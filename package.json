@@ -4,7 +4,7 @@
   "description": "Audit any self-hosted n8n instance for the misconfigurations that lead to takeover — the unauthenticated /rest/settings config+version leak, open owner-setup registration, exposed version vs known critical CVEs, and missing auth on the editor/REST API — and PROVE each one live with an anonymous probe. No API key needed.",
   "type": "module",
   "bin": {
-    "n8n-security": "./scripts/cli.js"
+    "n8n-security": "scripts/cli.js"
   },
   "scripts": {
     "audit": "node scripts/audit.js",
