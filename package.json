@@ -1,0 +1,35 @@
+{
+  "name": "n8n-security",
+  "version": "0.1.0",
+  "description": "Audit any self-hosted n8n instance for the misconfigurations that lead to takeover — the unauthenticated /rest/settings config+version leak, open owner-setup registration, exposed version vs known critical CVEs, and missing auth on the editor/REST API — and PROVE each one live with an anonymous probe. No API key needed.",
+  "type": "module",
+  "bin": {
+    "n8n-security": "./scripts/cli.js"
+  },
+  "scripts": {
+    "audit": "node scripts/audit.js",
+    "test": "node test/audit.test.js"
+  },
+  "keywords": [
+    "n8n",
+    "security",
+    "security-audit",
+    "auditor",
+    "workflow-automation",
+    "self-hosted",
+    "devsecops",
+    "cve",
+    "rce",
+    "exposure-check"
+  ],
+  "author": "Renzo Madueno (@Perufitlife)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Perufitlife/n8n-security"
+  },
+  "homepage": "https://github.com/Perufitlife/n8n-security",
+  "engines": {
+    "node": ">=18"
+  }
+}

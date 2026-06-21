@@ -1,0 +1,3 @@
+node_modules/
+*.log
+n8n-report.html
